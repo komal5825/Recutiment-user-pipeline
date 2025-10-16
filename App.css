@@ -1,0 +1,202 @@
+/* === Base === */
+* {
+  box-sizing: border-box;
+}
+
+body, html, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: "Poppins", sans-serif;
+  background-color: #f9f9fb;
+  color: #333;
+  overflow: hidden; /* prevent outer scroll */
+}
+
+/* === Layout === */
+.app-container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+/* === Sidebar === */
+.sidebar {
+  width: 240px;
+  background-color: #1f2937;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 16px;
+}
+
+.logo {
+  font-style: italic;
+  font-size: 18px;
+  background-color: #111827;
+  padding: 10px;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.menu-section h4 {
+  margin-top: 20px;
+  font-size: 13px;
+  color: #a1a1aa;
+  text-transform: uppercase;
+}
+
+.menu-section ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 6px 0;
+}
+
+.menu-section li {
+  padding: 6px 0;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.menu-section li:hover,
+.menu-section li.active {
+  color: #60a5fa;
+}
+
+.hr-info {
+  background-color: #374151;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+/* === Main Content === */
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* === Header === */
+.top-header {
+  display: flex;
+  align-items: center;
+  padding: 12px 20px;
+  background-color: #e5e7eb;
+  border-bottom: 2px solid #d1d5db;
+  flex-shrink: 0;
+}
+
+.search-bar {
+  flex: 0 0 250px;
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-right: 20px;
+}
+
+.page-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #111827;
+}
+
+/* === Subheader === */
+.sub-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  border-bottom: 1px solid #e5e7eb;
+  background-color: #f3f4f6;
+  flex-shrink: 0;
+}
+
+.tab {
+  background: none;
+  border: none;
+  font-size: 14px;
+  margin-right: 10px;
+  cursor: pointer;
+  padding: 6px 10px;
+}
+
+.tab.active {
+  border-bottom: 2px solid #3b82f6;
+  font-weight: 600;
+}
+
+.search-name {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* === Pipeline (main board) === */
+.pipeline {
+  display: flex;
+  flex-direction: row;
+  flex: 1;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 20px;
+  gap: 16px;
+  background-color: #f9fafb;
+  scroll-behavior: smooth;
+  height: 100%;
+}
+
+/* Each column */
+.pipeline-column {
+  flex: 0 0 220px; /* fixed width */
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 10px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  height: calc(100vh - 170px); /* fit screen minus headers */
+  overflow-y: auto;
+}
+
+.pipeline-column h3 {
+  font-size: 14px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 6px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  background: white;
+}
+
+/* === Candidate Cards === */
+.candidate-card {
+  background-color: #f3f4f6;
+  border: 1px solid #d1d5db;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  box-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+}
+
+.candidate-card:hover {
+  transform: scale(1.03);
+}
+
+.candidate-name {
+  font-weight: 600;
+  font-size: 14px;
+  margin: 0;
+}
+
+.candidate-role {
+  font-size: 12px;
+  color: #555;
+}
